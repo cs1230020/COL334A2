@@ -12,7 +12,10 @@ from datetime import datetime
 def kill_server():
     """Kill any existing server process"""
     try:
-        subprocess.run(['pkill', '-f', './server'], stderr=subprocess.DEVNULL)
+        if os.name == 'nt':  # Windows
+            subprocess.run(['taskkill', '/F', '/IM', 'python.exe'], stderr=subprocess.DEVNULL)
+        else:
+            subprocess.run(['pkill', '-f', 'server.py'], stderr=subprocess.DEVNULL)
         time.sleep(0.5)
     except:
         pass
@@ -35,7 +38,7 @@ def run_single_experiment():
     
     try:
         # Run client and capture output
-        result = subprocess.run(['./client'], 
+        result = subprocess.run(['python', 'client.py'], 
                               capture_output=True, 
                               text=True, 
                               timeout=30)
@@ -76,13 +79,12 @@ def run_experiments(k_values, num_repetitions):
     
     # Start server
     print("Starting server...")
-    server_process = subprocess.Popen(['./server'], 
+    server_process = subprocess.Popen(['python', 'server.py'], 
                                     stdout=subprocess.DEVNULL, 
                                     stderr=subprocess.DEVNULL)
     time.sleep(2)  # Give server time to start
     
     try:
-        # Check if server is running
         if server_process.poll() is not None:
             print("Error: Server failed to start")
             return
@@ -93,7 +95,6 @@ def run_experiments(k_values, num_repetitions):
         for k in k_values:
             print(f"\nTesting k = {k}")
             
-            # Update config
             config = update_config(k)
             
             times = []
@@ -111,7 +112,6 @@ def run_experiments(k_values, num_repetitions):
                 else:
                     print(" - Failed")
                 
-                # Small delay between runs
                 time.sleep(0.1)
             
             if successful_runs > 0:
@@ -136,7 +136,6 @@ def run_experiments(k_values, num_repetitions):
     except KeyboardInterrupt:
         print("\nExperiment interrupted by user")
     finally:
-        # Stop server
         print("Stopping server...")
         server_process.terminate()
         server_process.wait()
@@ -150,12 +149,9 @@ def save_results(results):
         print("No results to save")
         return
     
-    # Determine max number of repetitions
     max_reps = max(len(r['times']) for r in results)
     
-    # Save detailed results
     with open('experiment_results.csv', 'w', newline='') as f:
-        # Create header
         header = ['k', 'avg_time_ms', 'ci_margin', 'successful_runs']
         header.extend([f'rep{i+1}' for i in range(max_reps)])
         
@@ -169,17 +165,13 @@ def save_results(results):
                 f"{result['ci_margin']:.2f}",
                 result['successful_runs']
             ]
-            
-            # Add individual times
             row.extend([f"{t:.2f}" for t in result['times']])
-            # Pad with empty strings if needed
             row.extend([''] * (max_reps - len(result['times'])))
             
             writer.writerow(row)
     
     print(f"Results saved to experiment_results.csv")
     
-    # Save summary for easy plotting
     with open('results.csv', 'w', newline='') as f:
         writer = csv.writer(f)
         writer.writerow(['k', 'avg_time_ms', 'ci_margin'])
@@ -194,20 +186,16 @@ def save_results(results):
     print("Summary saved to results.csv")
 
 def main():
-    # Default values
     k_values = [1, 5, 10, 25, 50, 100, 200, 500]
     
-    # Read num_repetitions from config
     try:
         with open('config.json', 'r') as f:
             config = json.load(f)
-            num_repetitions = config.get('num_repetitions', 5)
+            num_repetitions = config.get('num_iterations', 5)
     except:
         num_repetitions = 5
     
-    # Allow command line arguments to override
     if len(sys.argv) > 1:
-        # Custom k values from command line
         k_values = [int(k) for k in sys.argv[1:]]
     
     print(f"Word Counter Client-Server Experiment")
@@ -217,23 +205,20 @@ def main():
     print(f"Start time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print()
     
-    # Check if executables exist
-    if not os.path.exists('./server'):
-        print("Error: ./server not found. Run 'make build' first.")
+    if not os.path.exists('server.py'):
+        print("Error: server.py not found.")
         sys.exit(1)
     
-    if not os.path.exists('./client'):
-        print("Error: ./client not found. Run 'make build' first.")
+    if not os.path.exists('client.py'):
+        print("Error: client.py not found.")
         sys.exit(1)
     
-    # Run experiments
     results = run_experiments(k_values, num_repetitions)
     
-    # Save results
     if results:
         save_results(results)
         print(f"\nExperiment completed at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
-        print("Run 'make plot' to generate the plot")
+        print("Run 'python plot_concurrent_results.py' to generate the plot")
     else:
         print("No successful experiments completed")
 
