@@ -1,0 +1,2982 @@
+Loaded 489 words from words.txt
+Round-robin processor started
+Round-Robin Server listening on 0.0.0.0:8888
+============================================================
+Round-Robin Scheduling Active:
+- Each client gets one request processed per turn
+- Prevents any client from monopolizing the server
+============================================================
+Press Ctrl+C to stop the server
+
+New client connected: 127.0.0.1:53633
+Registered client 127.0.0.1:53633 (Total clients: 1)
+Added request from 127.0.0.1:53633: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=0, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Added request from 127.0.0.1:53633: 5,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=5, k=5
+Sent response to 127.0.0.1:53633: 30 bytes
+Added request from 127.0.0.1:53633: 10,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=10, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Added request from 127.0.0.1:53633: 15,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=15, k=5
+Sent response to 127.0.0.1:53633: 50 bytes
+Added request from 127.0.0.1:53633: 20,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=20, k=5
+Sent response to 127.0.0.1:53633: 49 bytes
+Added request from 127.0.0.1:53633: 25,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=25, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Added request from 127.0.0.1:53633: 30,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=30, k=5
+Sent response to 127.0.0.1:53633: 48 bytes
+Added request from 127.0.0.1:53633: 35,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=35, k=5
+Sent response to 127.0.0.1:53633: 45 bytes
+Added request from 127.0.0.1:53633: 40,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=40, k=5
+Sent response to 127.0.0.1:53633: 39 bytes
+Added request from 127.0.0.1:53633: 45,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=45, k=5
+Sent response to 127.0.0.1:53633: 35 bytes
+Added request from 127.0.0.1:53633: 50,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=50, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 55,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=55, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 60,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=60, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Added request from 127.0.0.1:53633: 65,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=65, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Added request from 127.0.0.1:53633: 70,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=70, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Added request from 127.0.0.1:53633: 75,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=75, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Added request from 127.0.0.1:53633: 80,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=80, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 85,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=85, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 90,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=90, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Added request from 127.0.0.1:53633: 95,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=95, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Added request from 127.0.0.1:53633: 100,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=100, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 105,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=105, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=110, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=115, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Added request from 127.0.0.1:53633: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=120, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Added request from 127.0.0.1:53633: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=125, k=5
+Sent response to 127.0.0.1:53633: 34 bytes
+Added request from 127.0.0.1:53633: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=130, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=135, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Added request from 127.0.0.1:53633: 140,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=140, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=145, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Added request from 127.0.0.1:53633: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=150, k=5
+Sent response to 127.0.0.1:53633: 26 bytes
+Added request from 127.0.0.1:53633: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=155, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=160, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Added request from 127.0.0.1:53633: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=165, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=170, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Added request from 127.0.0.1:53633: 175,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=175, k=5
+Sent response to 127.0.0.1:53633: 44 bytes
+Added request from 127.0.0.1:53633: 180,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=180, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Added request from 127.0.0.1:53633: 185,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=185, k=5
+Sent response to 127.0.0.1:53633: 28 bytes
+Added request from 127.0.0.1:53633: 190,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=190, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Added request from 127.0.0.1:53633: 195,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=195, k=5
+Sent response to 127.0.0.1:53633: 35 bytes
+Added request from 127.0.0.1:53633: 200,5 (Queue size: 1)
+New client connected: 127.0.0.1:53634
+Registered client 127.0.0.1:53634 (Total clients: 2)
+Added request from 127.0.0.1:53634: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=200, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Processing request from 127.0.0.1:53634: offset=0, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Added request from 127.0.0.1:53633: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 5,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=205, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=5, k=5
+Sent response to 127.0.0.1:53634: 30 bytes
+Added request from 127.0.0.1:53633: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 10,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=210, k=5
+Sent response to 127.0.0.1:53633: 50 bytes
+Processing request from 127.0.0.1:53634: offset=10, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Added request from 127.0.0.1:53633: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 15,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=215, k=5
+Sent response to 127.0.0.1:53633: 43 bytes
+Processing request from 127.0.0.1:53634: offset=15, k=5
+Sent response to 127.0.0.1:53634: 50 bytes
+Added request from 127.0.0.1:53633: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 20,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=220, k=5
+Sent response to 127.0.0.1:53633: 41 bytes
+Processing request from 127.0.0.1:53634: offset=20, k=5
+Sent response to 127.0.0.1:53634: 49 bytes
+Added request from 127.0.0.1:53633: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 25,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=225, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Processing request from 127.0.0.1:53634: offset=25, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Added request from 127.0.0.1:53633: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 30,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=230, k=5
+Sent response to 127.0.0.1:53633: 29 bytes
+Processing request from 127.0.0.1:53634: offset=30, k=5
+Sent response to 127.0.0.1:53634: 48 bytes
+Added request from 127.0.0.1:53633: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 35,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=235, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Processing request from 127.0.0.1:53634: offset=35, k=5
+Sent response to 127.0.0.1:53634: 45 bytes
+Added request from 127.0.0.1:53633: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 40,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=240, k=5
+Sent response to 127.0.0.1:53633: 25 bytes
+Processing request from 127.0.0.1:53634: offset=40, k=5
+Sent response to 127.0.0.1:53634: 39 bytes
+Added request from 127.0.0.1:53633: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 45,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=245, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Processing request from 127.0.0.1:53634: offset=45, k=5
+Sent response to 127.0.0.1:53634: 35 bytes
+Added request from 127.0.0.1:53633: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 50,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=250, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Processing request from 127.0.0.1:53634: offset=50, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 55,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=255, k=5
+Sent response to 127.0.0.1:53633: 47 bytes
+Processing request from 127.0.0.1:53634: offset=55, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 60,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=260, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Processing request from 127.0.0.1:53634: offset=60, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Added request from 127.0.0.1:53633: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 65,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=265, k=5
+Sent response to 127.0.0.1:53633: 34 bytes
+Processing request from 127.0.0.1:53634: offset=65, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Added request from 127.0.0.1:53633: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 70,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=270, k=5
+Sent response to 127.0.0.1:53633: 25 bytes
+Processing request from 127.0.0.1:53634: offset=70, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Added request from 127.0.0.1:53633: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 75,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=275, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Processing request from 127.0.0.1:53634: offset=75, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Added request from 127.0.0.1:53633: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 80,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=280, k=5
+Sent response to 127.0.0.1:53633: 26 bytes
+Processing request from 127.0.0.1:53634: offset=80, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53634: 85,5 (Queue size: 1)
+Added request from 127.0.0.1:53633: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=285, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=85, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 290,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 90,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=290, k=5
+Sent response to 127.0.0.1:53633: 30 bytes
+Processing request from 127.0.0.1:53634: offset=90, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Added request from 127.0.0.1:53633: 295,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 95,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=295, k=5
+Sent response to 127.0.0.1:53633: 44 bytes
+Processing request from 127.0.0.1:53634: offset=95, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Added request from 127.0.0.1:53633: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 100,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=300, k=5
+Sent response to 127.0.0.1:53633: 35 bytes
+Processing request from 127.0.0.1:53634: offset=100, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 305,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 105,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=305, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Processing request from 127.0.0.1:53634: offset=105, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=310, k=5
+Sent response to 127.0.0.1:53633: 29 bytes
+Processing request from 127.0.0.1:53634: offset=110, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=315, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=115, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Added request from 127.0.0.1:53633: 320,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=320, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Processing request from 127.0.0.1:53634: offset=120, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Added request from 127.0.0.1:53633: 325,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=325, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=125, k=5
+Sent response to 127.0.0.1:53634: 34 bytes
+Added request from 127.0.0.1:53633: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=330, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Processing request from 127.0.0.1:53634: offset=130, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 335,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=335, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Processing request from 127.0.0.1:53634: offset=135, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Added request from 127.0.0.1:53633: 340,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 140,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=340, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Processing request from 127.0.0.1:53634: offset=140, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 345,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=345, k=5
+Sent response to 127.0.0.1:53633: 41 bytes
+Processing request from 127.0.0.1:53634: offset=145, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Added request from 127.0.0.1:53633: 350,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=350, k=5
+Sent response to 127.0.0.1:53633: 30 bytes
+Processing request from 127.0.0.1:53634: offset=150, k=5
+Sent response to 127.0.0.1:53634: 26 bytes
+Added request from 127.0.0.1:53633: 355,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=355, k=5
+Sent response to 127.0.0.1:53633: 32 bytes
+Processing request from 127.0.0.1:53634: offset=155, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 360,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=360, k=5
+Sent response to 127.0.0.1:53633: 24 bytes
+Processing request from 127.0.0.1:53634: offset=160, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Added request from 127.0.0.1:53633: 365,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=365, k=5
+Sent response to 127.0.0.1:53633: 25 bytes
+Processing request from 127.0.0.1:53634: offset=165, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 370,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=370, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Processing request from 127.0.0.1:53634: offset=170, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Added request from 127.0.0.1:53633: 375,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 175,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=375, k=5
+Sent response to 127.0.0.1:53633: 43 bytes
+Processing request from 127.0.0.1:53634: offset=175, k=5
+Sent response to 127.0.0.1:53634: 44 bytes
+Added request from 127.0.0.1:53633: 380,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 180,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=380, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Processing request from 127.0.0.1:53634: offset=180, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Added request from 127.0.0.1:53633: 385,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 185,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=385, k=5
+Sent response to 127.0.0.1:53633: 39 bytes
+Processing request from 127.0.0.1:53634: offset=185, k=5
+Sent response to 127.0.0.1:53634: 28 bytes
+Added request from 127.0.0.1:53633: 390,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 190,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=390, k=5
+Sent response to 127.0.0.1:53633: 36 bytes
+Processing request from 127.0.0.1:53634: offset=190, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Added request from 127.0.0.1:53633: 395,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 195,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=395, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=195, k=5
+Sent response to 127.0.0.1:53634: 35 bytes
+Added request from 127.0.0.1:53633: 400,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 200,5 (Queue size: 1)
+New client connected: 127.0.0.1:53635
+Registered client 127.0.0.1:53635 (Total clients: 3)
+Added request from 127.0.0.1:53635: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=400, k=5
+Sent response to 127.0.0.1:53633: 24 bytes
+Processing request from 127.0.0.1:53634: offset=200, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Processing request from 127.0.0.1:53635: offset=0, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Added request from 127.0.0.1:53633: 405,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 205,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=405, k=5
+Sent response to 127.0.0.1:53633: 27 bytes
+Processing request from 127.0.0.1:53634: offset=205, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=5, k=5
+Sent response to 127.0.0.1:53635: 30 bytes
+Added request from 127.0.0.1:53633: 410,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 10,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=410, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Processing request from 127.0.0.1:53634: offset=210, k=5
+Sent response to 127.0.0.1:53634: 50 bytes
+Processing request from 127.0.0.1:53635: offset=10, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Added request from 127.0.0.1:53633: 415,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 15,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=415, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Processing request from 127.0.0.1:53634: offset=215, k=5
+Sent response to 127.0.0.1:53634: 43 bytes
+Processing request from 127.0.0.1:53635: offset=15, k=5
+Sent response to 127.0.0.1:53635: 50 bytes
+Added request from 127.0.0.1:53633: 420,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 20,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=420, k=5
+Sent response to 127.0.0.1:53633: 34 bytes
+Processing request from 127.0.0.1:53634: offset=220, k=5
+Sent response to 127.0.0.1:53634: 41 bytes
+Processing request from 127.0.0.1:53635: offset=20, k=5
+Sent response to 127.0.0.1:53635: 49 bytes
+Added request from 127.0.0.1:53633: 425,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 25,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=425, k=5
+Sent response to 127.0.0.1:53633: 34 bytes
+Processing request from 127.0.0.1:53634: offset=225, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Processing request from 127.0.0.1:53635: offset=25, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Added request from 127.0.0.1:53633: 430,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 30,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 230,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=430, k=5
+Sent response to 127.0.0.1:53633: 34 bytes
+Processing request from 127.0.0.1:53634: offset=230, k=5
+Sent response to 127.0.0.1:53634: 29 bytes
+Processing request from 127.0.0.1:53635: offset=30, k=5
+Sent response to 127.0.0.1:53635: 48 bytes
+Added request from 127.0.0.1:53633: 435,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 35,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=435, k=5
+Sent response to 127.0.0.1:53633: 31 bytes
+Processing request from 127.0.0.1:53634: offset=235, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Processing request from 127.0.0.1:53635: offset=35, k=5
+Sent response to 127.0.0.1:53635: 45 bytes
+Added request from 127.0.0.1:53633: 440,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 40,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=440, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Processing request from 127.0.0.1:53634: offset=240, k=5
+Sent response to 127.0.0.1:53634: 25 bytes
+Processing request from 127.0.0.1:53635: offset=40, k=5
+Sent response to 127.0.0.1:53635: 39 bytes
+Added request from 127.0.0.1:53633: 445,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 45,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=445, k=5
+Sent response to 127.0.0.1:53633: 38 bytes
+Processing request from 127.0.0.1:53634: offset=245, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Processing request from 127.0.0.1:53635: offset=45, k=5
+Sent response to 127.0.0.1:53635: 35 bytes
+Added request from 127.0.0.1:53633: 450,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 250,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=450, k=5
+Sent response to 127.0.0.1:53633: 27 bytes
+Processing request from 127.0.0.1:53634: offset=250, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Processing request from 127.0.0.1:53635: offset=50, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53633: 455,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 55,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=455, k=5
+Sent response to 127.0.0.1:53633: 33 bytes
+Processing request from 127.0.0.1:53634: offset=255, k=5
+Sent response to 127.0.0.1:53634: 47 bytes
+Processing request from 127.0.0.1:53635: offset=55, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53633: 460,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=460, k=5
+Sent response to 127.0.0.1:53633: 39 bytes
+Processing request from 127.0.0.1:53634: offset=260, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Processing request from 127.0.0.1:53635: offset=60, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Added request from 127.0.0.1:53633: 465,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 65,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 265,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=465, k=5
+Sent response to 127.0.0.1:53633: 43 bytes
+Processing request from 127.0.0.1:53634: offset=265, k=5
+Sent response to 127.0.0.1:53634: 34 bytes
+Processing request from 127.0.0.1:53635: offset=65, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Added request from 127.0.0.1:53633: 470,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 70,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=470, k=5
+Sent response to 127.0.0.1:53633: 40 bytes
+Processing request from 127.0.0.1:53634: offset=270, k=5
+Sent response to 127.0.0.1:53634: 25 bytes
+Processing request from 127.0.0.1:53635: offset=70, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Added request from 127.0.0.1:53633: 475,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 75,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=475, k=5
+Sent response to 127.0.0.1:53633: 37 bytes
+Processing request from 127.0.0.1:53634: offset=275, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Processing request from 127.0.0.1:53635: offset=75, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Added request from 127.0.0.1:53633: 480,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 80,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=480, k=5
+Sent response to 127.0.0.1:53633: 27 bytes
+Processing request from 127.0.0.1:53634: offset=280, k=5
+Sent response to 127.0.0.1:53634: 26 bytes
+Processing request from 127.0.0.1:53635: offset=80, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53633: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 285,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 85,5 (Queue size: 1)
+Processing request from 127.0.0.1:53633: offset=485, k=5
+Sent response to 127.0.0.1:53633: 30 bytes
+Processing request from 127.0.0.1:53634: offset=285, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=85, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53634: 290,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53633 (Remaining clients: 2)
+Client 127.0.0.1:53633 disconnected
+Added request from 127.0.0.1:53635: 90,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=290, k=5
+Sent response to 127.0.0.1:53634: 30 bytes
+Processing request from 127.0.0.1:53635: offset=90, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53634: 295,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 95,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=295, k=5
+Sent response to 127.0.0.1:53634: 44 bytes
+Processing request from 127.0.0.1:53635: offset=95, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53634: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 100,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=300, k=5
+Sent response to 127.0.0.1:53634: 35 bytes
+Processing request from 127.0.0.1:53635: offset=100, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 305,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 105,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=305, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Processing request from 127.0.0.1:53635: offset=105, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=310, k=5
+Sent response to 127.0.0.1:53634: 29 bytes
+Processing request from 127.0.0.1:53635: offset=110, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53634: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=315, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=115, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Added request from 127.0.0.1:53634: 320,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=320, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Processing request from 127.0.0.1:53635: offset=120, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Added request from 127.0.0.1:53634: 325,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=325, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=125, k=5
+Sent response to 127.0.0.1:53635: 34 bytes
+Added request from 127.0.0.1:53634: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=330, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Processing request from 127.0.0.1:53635: offset=130, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 335,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=335, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Processing request from 127.0.0.1:53635: offset=135, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53635: 140,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 340,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=340, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Processing request from 127.0.0.1:53635: offset=140, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 345,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=345, k=5
+Sent response to 127.0.0.1:53634: 41 bytes
+Processing request from 127.0.0.1:53635: offset=145, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Added request from 127.0.0.1:53634: 350,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=350, k=5
+Sent response to 127.0.0.1:53634: 30 bytes
+Processing request from 127.0.0.1:53635: offset=150, k=5
+Sent response to 127.0.0.1:53635: 26 bytes
+Added request from 127.0.0.1:53634: 355,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=355, k=5
+Sent response to 127.0.0.1:53634: 32 bytes
+Processing request from 127.0.0.1:53635: offset=155, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53634: 360,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=360, k=5
+Sent response to 127.0.0.1:53634: 24 bytes
+Processing request from 127.0.0.1:53635: offset=160, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Added request from 127.0.0.1:53634: 365,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=365, k=5
+Sent response to 127.0.0.1:53634: 25 bytes
+Processing request from 127.0.0.1:53635: offset=165, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53634: 370,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=370, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Processing request from 127.0.0.1:53635: offset=170, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Added request from 127.0.0.1:53634: 375,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 175,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=375, k=5
+Sent response to 127.0.0.1:53634: 43 bytes
+Processing request from 127.0.0.1:53635: offset=175, k=5
+Sent response to 127.0.0.1:53635: 44 bytes
+Added request from 127.0.0.1:53634: 380,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 180,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=380, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Processing request from 127.0.0.1:53635: offset=180, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Added request from 127.0.0.1:53634: 385,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 185,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=385, k=5
+Sent response to 127.0.0.1:53634: 39 bytes
+Processing request from 127.0.0.1:53635: offset=185, k=5
+Sent response to 127.0.0.1:53635: 28 bytes
+Added request from 127.0.0.1:53635: 190,5 (Queue size: 1)
+Added request from 127.0.0.1:53634: 390,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=390, k=5
+Sent response to 127.0.0.1:53634: 36 bytes
+Processing request from 127.0.0.1:53635: offset=190, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Added request from 127.0.0.1:53634: 395,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 195,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=395, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=195, k=5
+Sent response to 127.0.0.1:53635: 35 bytes
+Added request from 127.0.0.1:53634: 400,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 200,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=400, k=5
+Sent response to 127.0.0.1:53634: 24 bytes
+Processing request from 127.0.0.1:53635: offset=200, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Added request from 127.0.0.1:53634: 405,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 205,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=405, k=5
+Sent response to 127.0.0.1:53634: 27 bytes
+Processing request from 127.0.0.1:53635: offset=205, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53634: 410,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 210,5 (Queue size: 1)
+New client connected: 127.0.0.1:53636
+Registered client 127.0.0.1:53636 (Total clients: 3)
+Added request from 127.0.0.1:53636: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=410, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Processing request from 127.0.0.1:53635: offset=210, k=5
+Sent response to 127.0.0.1:53635: 50 bytes
+Processing request from 127.0.0.1:53636: offset=0, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Added request from 127.0.0.1:53634: 415,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 215,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=415, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Processing request from 127.0.0.1:53635: offset=215, k=5
+Sent response to 127.0.0.1:53635: 43 bytes
+Processing request from 127.0.0.1:53636: offset=5, k=5
+Sent response to 127.0.0.1:53636: 30 bytes
+Added request from 127.0.0.1:53634: 420,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 10,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 220,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=420, k=5
+Sent response to 127.0.0.1:53634: 34 bytes
+Processing request from 127.0.0.1:53635: offset=220, k=5
+Sent response to 127.0.0.1:53635: 41 bytes
+Processing request from 127.0.0.1:53636: offset=10, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53634: 425,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 15,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 225,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=425, k=5
+Sent response to 127.0.0.1:53634: 34 bytes
+Processing request from 127.0.0.1:53635: offset=225, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Processing request from 127.0.0.1:53636: offset=15, k=5
+Sent response to 127.0.0.1:53636: 50 bytes
+Added request from 127.0.0.1:53634: 430,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 20,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 230,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=430, k=5
+Sent response to 127.0.0.1:53634: 34 bytes
+Processing request from 127.0.0.1:53635: offset=230, k=5
+Sent response to 127.0.0.1:53635: 29 bytes
+Processing request from 127.0.0.1:53636: offset=20, k=5
+Sent response to 127.0.0.1:53636: 49 bytes
+Added request from 127.0.0.1:53634: 435,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 25,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=435, k=5
+Sent response to 127.0.0.1:53634: 31 bytes
+Processing request from 127.0.0.1:53635: offset=235, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Processing request from 127.0.0.1:53636: offset=25, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53634: 440,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 30,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=440, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Processing request from 127.0.0.1:53635: offset=240, k=5
+Sent response to 127.0.0.1:53635: 25 bytes
+Processing request from 127.0.0.1:53636: offset=30, k=5
+Sent response to 127.0.0.1:53636: 48 bytes
+Added request from 127.0.0.1:53634: 445,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 35,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 245,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=445, k=5
+Sent response to 127.0.0.1:53634: 38 bytes
+Processing request from 127.0.0.1:53635: offset=245, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Processing request from 127.0.0.1:53636: offset=35, k=5
+Sent response to 127.0.0.1:53636: 45 bytes
+Added request from 127.0.0.1:53634: 450,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 40,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 250,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=450, k=5
+Sent response to 127.0.0.1:53634: 27 bytes
+Processing request from 127.0.0.1:53635: offset=250, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Processing request from 127.0.0.1:53636: offset=40, k=5
+Sent response to 127.0.0.1:53636: 39 bytes
+Added request from 127.0.0.1:53634: 455,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 45,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 255,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=455, k=5
+Sent response to 127.0.0.1:53634: 33 bytes
+Processing request from 127.0.0.1:53635: offset=255, k=5
+Sent response to 127.0.0.1:53635: 47 bytes
+Processing request from 127.0.0.1:53636: offset=45, k=5
+Sent response to 127.0.0.1:53636: 35 bytes
+Added request from 127.0.0.1:53634: 460,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 260,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=460, k=5
+Sent response to 127.0.0.1:53634: 39 bytes
+Processing request from 127.0.0.1:53635: offset=260, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Processing request from 127.0.0.1:53636: offset=50, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Added request from 127.0.0.1:53634: 465,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 55,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 265,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=465, k=5
+Sent response to 127.0.0.1:53634: 43 bytes
+Processing request from 127.0.0.1:53635: offset=265, k=5
+Sent response to 127.0.0.1:53635: 34 bytes
+Processing request from 127.0.0.1:53636: offset=55, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53634: 470,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 60,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=470, k=5
+Sent response to 127.0.0.1:53634: 40 bytes
+Processing request from 127.0.0.1:53635: offset=270, k=5
+Sent response to 127.0.0.1:53635: 25 bytes
+Processing request from 127.0.0.1:53636: offset=60, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53634: 475,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 65,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=475, k=5
+Sent response to 127.0.0.1:53634: 37 bytes
+Processing request from 127.0.0.1:53635: offset=275, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Processing request from 127.0.0.1:53636: offset=65, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53634: 480,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 70,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=480, k=5
+Sent response to 127.0.0.1:53634: 27 bytes
+Processing request from 127.0.0.1:53635: offset=280, k=5
+Sent response to 127.0.0.1:53635: 26 bytes
+Processing request from 127.0.0.1:53636: offset=70, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53634: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 75,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53634: offset=485, k=5
+Sent response to 127.0.0.1:53634: 30 bytes
+Processing request from 127.0.0.1:53635: offset=285, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Processing request from 127.0.0.1:53636: offset=75, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Added request from 127.0.0.1:53635: 290,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 80,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53634 (Remaining clients: 2)
+Client 127.0.0.1:53634 disconnected
+Processing request from 127.0.0.1:53635: offset=290, k=5
+Sent response to 127.0.0.1:53635: 30 bytes
+Processing request from 127.0.0.1:53636: offset=80, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 295,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 85,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=295, k=5
+Sent response to 127.0.0.1:53635: 44 bytes
+Processing request from 127.0.0.1:53636: offset=85, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Added request from 127.0.0.1:53635: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 90,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=300, k=5
+Sent response to 127.0.0.1:53635: 35 bytes
+Processing request from 127.0.0.1:53636: offset=90, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53635: 305,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 95,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=305, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Processing request from 127.0.0.1:53636: offset=95, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53635: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 100,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=310, k=5
+Sent response to 127.0.0.1:53635: 29 bytes
+Processing request from 127.0.0.1:53636: offset=100, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 105,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=315, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Processing request from 127.0.0.1:53636: offset=105, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 320,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=320, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Processing request from 127.0.0.1:53636: offset=110, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Added request from 127.0.0.1:53635: 325,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=325, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Processing request from 127.0.0.1:53636: offset=115, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Added request from 127.0.0.1:53635: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=330, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Processing request from 127.0.0.1:53636: offset=120, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53635: 335,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=335, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Processing request from 127.0.0.1:53636: offset=125, k=5
+Sent response to 127.0.0.1:53636: 34 bytes
+Added request from 127.0.0.1:53635: 340,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=340, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Processing request from 127.0.0.1:53636: offset=130, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 345,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=345, k=5
+Sent response to 127.0.0.1:53635: 41 bytes
+Processing request from 127.0.0.1:53636: offset=135, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53635: 350,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 140,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=350, k=5
+Sent response to 127.0.0.1:53635: 30 bytes
+Processing request from 127.0.0.1:53636: offset=140, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 355,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=355, k=5
+Sent response to 127.0.0.1:53635: 32 bytes
+Processing request from 127.0.0.1:53636: offset=145, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53635: 360,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=360, k=5
+Sent response to 127.0.0.1:53635: 24 bytes
+Processing request from 127.0.0.1:53636: offset=150, k=5
+Sent response to 127.0.0.1:53636: 26 bytes
+Added request from 127.0.0.1:53635: 365,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=365, k=5
+Sent response to 127.0.0.1:53635: 25 bytes
+Processing request from 127.0.0.1:53636: offset=155, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Added request from 127.0.0.1:53635: 370,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=370, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Processing request from 127.0.0.1:53636: offset=160, k=5
+Sent response to 127.0.0.1:53636: 40 bytes
+Added request from 127.0.0.1:53635: 375,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=375, k=5
+Sent response to 127.0.0.1:53635: 43 bytes
+Processing request from 127.0.0.1:53636: offset=165, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Added request from 127.0.0.1:53635: 380,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53635: offset=380, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Processing request from 127.0.0.1:53636: offset=170, k=5Added request from 127.0.0.1:53635: 385,5 (Queue size: 1)
+
+Sent response to 127.0.0.1:53636: 40 bytes
+Processing request from 127.0.0.1:53635: offset=385, k=5
+Sent response to 127.0.0.1:53635: 39 bytes
+Added request from 127.0.0.1:53636: 175,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 390,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=175, k=5
+Sent response to 127.0.0.1:53636: 44 bytes
+Processing request from 127.0.0.1:53635: offset=390, k=5
+Sent response to 127.0.0.1:53635: 36 bytes
+Added request from 127.0.0.1:53636: 180,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 395,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=180, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Processing request from 127.0.0.1:53635: offset=395, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53636: 185,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 400,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=185, k=5
+Sent response to 127.0.0.1:53636: 28 bytes
+Processing request from 127.0.0.1:53635: offset=400, k=5
+Sent response to 127.0.0.1:53635: 24 bytes
+Added request from 127.0.0.1:53636: 190,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 405,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=190, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Processing request from 127.0.0.1:53635: offset=405, k=5
+Sent response to 127.0.0.1:53635: 27 bytes
+Added request from 127.0.0.1:53636: 195,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 410,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=195, k=5
+Sent response to 127.0.0.1:53636: 35 bytes
+Processing request from 127.0.0.1:53635: offset=410, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Added request from 127.0.0.1:53636: 200,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 415,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=200, k=5
+Sent response to 127.0.0.1:53636: 40 bytes
+Processing request from 127.0.0.1:53635: offset=415, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Added request from 127.0.0.1:53636: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 420,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=205, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Processing request from 127.0.0.1:53635: offset=420, k=5
+Sent response to 127.0.0.1:53635: 34 bytes
+Added request from 127.0.0.1:53636: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 425,5 (Queue size: 1)
+New client connected: 127.0.0.1:53637
+Registered client 127.0.0.1:53637 (Total clients: 3)
+Added request from 127.0.0.1:53637: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=210, k=5
+Sent response to 127.0.0.1:53636: 50 bytes
+Processing request from 127.0.0.1:53637: offset=0, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Processing request from 127.0.0.1:53635: offset=425, k=5
+Sent response to 127.0.0.1:53635: 34 bytes
+Added request from 127.0.0.1:53636: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 430,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=215, k=5
+Sent response to 127.0.0.1:53636: 43 bytes
+Processing request from 127.0.0.1:53637: offset=5, k=5
+Sent response to 127.0.0.1:53637: 30 bytes
+Processing request from 127.0.0.1:53635: offset=430, k=5
+Sent response to 127.0.0.1:53635: 34 bytes
+Added request from 127.0.0.1:53636: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 10,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 435,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=220, k=5
+Sent response to 127.0.0.1:53636: 41 bytes
+Processing request from 127.0.0.1:53637: offset=10, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Processing request from 127.0.0.1:53635: offset=435, k=5
+Sent response to 127.0.0.1:53635: 31 bytes
+Added request from 127.0.0.1:53636: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 15,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 440,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=225, k=5
+Sent response to 127.0.0.1:53636: 40 bytes
+Processing request from 127.0.0.1:53637: offset=15, k=5
+Sent response to 127.0.0.1:53637: 50 bytes
+Processing request from 127.0.0.1:53635: offset=440, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Added request from 127.0.0.1:53636: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 20,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 445,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=230, k=5
+Sent response to 127.0.0.1:53636: 29 bytes
+Processing request from 127.0.0.1:53637: offset=20, k=5
+Sent response to 127.0.0.1:53637: 49 bytes
+Processing request from 127.0.0.1:53635: offset=445, k=5
+Sent response to 127.0.0.1:53635: 38 bytes
+Added request from 127.0.0.1:53636: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 25,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 450,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=235, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Processing request from 127.0.0.1:53637: offset=25, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Processing request from 127.0.0.1:53635: offset=450, k=5
+Sent response to 127.0.0.1:53635: 27 bytes
+Added request from 127.0.0.1:53636: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 30,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 455,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=240, k=5
+Sent response to 127.0.0.1:53636: 25 bytes
+Processing request from 127.0.0.1:53637: offset=30, k=5
+Sent response to 127.0.0.1:53637: 48 bytes
+Processing request from 127.0.0.1:53635: offset=455, k=5
+Sent response to 127.0.0.1:53635: 33 bytes
+Added request from 127.0.0.1:53636: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 35,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 460,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=245, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Processing request from 127.0.0.1:53637: offset=35, k=5
+Sent response to 127.0.0.1:53637: 45 bytes
+Processing request from 127.0.0.1:53635: offset=460, k=5
+Sent response to 127.0.0.1:53635: 39 bytes
+Added request from 127.0.0.1:53636: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 40,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 465,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=250, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Processing request from 127.0.0.1:53637: offset=40, k=5
+Sent response to 127.0.0.1:53637: 39 bytes
+Processing request from 127.0.0.1:53635: offset=465, k=5
+Sent response to 127.0.0.1:53635: 43 bytes
+Added request from 127.0.0.1:53636: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 45,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 470,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=255, k=5
+Sent response to 127.0.0.1:53636: 47 bytes
+Processing request from 127.0.0.1:53637: offset=45, k=5
+Sent response to 127.0.0.1:53637: 35 bytes
+Processing request from 127.0.0.1:53635: offset=470, k=5
+Sent response to 127.0.0.1:53635: 40 bytes
+Added request from 127.0.0.1:53636: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 475,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=260, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Processing request from 127.0.0.1:53637: offset=50, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53635: offset=475, k=5
+Sent response to 127.0.0.1:53635: 37 bytes
+Added request from 127.0.0.1:53636: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 55,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 480,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=265, k=5
+Sent response to 127.0.0.1:53636: 34 bytes
+Processing request from 127.0.0.1:53637: offset=55, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53635: offset=480, k=5
+Sent response to 127.0.0.1:53635: 27 bytes
+Added request from 127.0.0.1:53636: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53635: 485,5 (Queue size: 1)
+Processing request from 127.0.0.1:53636: offset=270, k=5
+Sent response to 127.0.0.1:53636: 25 bytes
+Processing request from 127.0.0.1:53637: offset=60, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Processing request from 127.0.0.1:53635: offset=485, k=5
+Sent response to 127.0.0.1:53635: 30 bytes
+Added request from 127.0.0.1:53636: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 65,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53635 (Remaining clients: 2)
+Client 127.0.0.1:53635 disconnected
+Processing request from 127.0.0.1:53637: offset=65, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Processing request from 127.0.0.1:53636: offset=275, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53637: 70,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 280,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=70, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Processing request from 127.0.0.1:53636: offset=280, k=5
+Sent response to 127.0.0.1:53636: 26 bytes
+Added request from 127.0.0.1:53637: 75,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=75, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Processing request from 127.0.0.1:53636: offset=285, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53637: 80,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 290,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=80, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=290, k=5
+Sent response to 127.0.0.1:53636: 30 bytes
+Added request from 127.0.0.1:53637: 85,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 295,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=85, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53636: offset=295, k=5
+Sent response to 127.0.0.1:53636: 44 bytes
+Added request from 127.0.0.1:53637: 90,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 300,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=90, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Processing request from 127.0.0.1:53636: offset=300, k=5
+Sent response to 127.0.0.1:53636: 35 bytes
+Added request from 127.0.0.1:53637: 95,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 305,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=95, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Processing request from 127.0.0.1:53636: offset=305, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Added request from 127.0.0.1:53637: 100,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 310,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=100, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=310, k=5
+Sent response to 127.0.0.1:53636: 29 bytes
+Added request from 127.0.0.1:53637: 105,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 315,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=105, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=315, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53637: 110,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 320,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=110, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53636: offset=320, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53637: 115,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 325,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=115, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Processing request from 127.0.0.1:53636: offset=325, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53637: 120,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 330,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=120, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Processing request from 127.0.0.1:53636: offset=330, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53637: 125,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 335,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=125, k=5
+Sent response to 127.0.0.1:53637: 34 bytes
+Processing request from 127.0.0.1:53636: offset=335, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53637: 130,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 340,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=130, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=340, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53637: 135,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 345,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=135, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Processing request from 127.0.0.1:53636: offset=345, k=5
+Sent response to 127.0.0.1:53636: 41 bytes
+Added request from 127.0.0.1:53637: 140,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 350,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=140, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=350, k=5
+Sent response to 127.0.0.1:53636: 30 bytes
+Added request from 127.0.0.1:53637: 145,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 355,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=145, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Processing request from 127.0.0.1:53636: offset=355, k=5
+Sent response to 127.0.0.1:53636: 32 bytes
+Added request from 127.0.0.1:53637: 150,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 360,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=150, k=5
+Sent response to 127.0.0.1:53637: 26 bytes
+Processing request from 127.0.0.1:53636: offset=360, k=5
+Sent response to 127.0.0.1:53636: 24 bytes
+Added request from 127.0.0.1:53637: 155,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 365,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=155, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53636: offset=365, k=5
+Sent response to 127.0.0.1:53636: 25 bytes
+Added request from 127.0.0.1:53637: 160,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 370,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=160, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Processing request from 127.0.0.1:53636: offset=370, k=5
+Sent response to 127.0.0.1:53636: 40 bytes
+Added request from 127.0.0.1:53637: 165,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 375,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=165, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53636: offset=375, k=5
+Sent response to 127.0.0.1:53636: 43 bytes
+Added request from 127.0.0.1:53637: 170,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 380,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=170, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Processing request from 127.0.0.1:53636: offset=380, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53637: 175,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 385,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=175, k=5
+Sent response to 127.0.0.1:53637: 44 bytes
+Processing request from 127.0.0.1:53636: offset=385, k=5
+Sent response to 127.0.0.1:53636: 39 bytes
+Added request from 127.0.0.1:53637: 180,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 390,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=180, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Processing request from 127.0.0.1:53636: offset=390, k=5
+Sent response to 127.0.0.1:53636: 36 bytes
+Added request from 127.0.0.1:53637: 185,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 395,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=185, k=5
+Sent response to 127.0.0.1:53637: 28 bytes
+Processing request from 127.0.0.1:53636: offset=395, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53637: 190,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 400,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=190, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Processing request from 127.0.0.1:53636: offset=400, k=5
+Sent response to 127.0.0.1:53636: 24 bytes
+Added request from 127.0.0.1:53637: 195,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 405,5 (Queue size: 1)
+New client connected: 127.0.0.1:53638
+Registered client 127.0.0.1:53638 (Total clients: 3)
+Added request from 127.0.0.1:53638: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=195, k=5
+Sent response to 127.0.0.1:53637: 35 bytes
+Processing request from 127.0.0.1:53638: offset=0, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53636: offset=405, k=5
+Sent response to 127.0.0.1:53636: 27 bytes
+Added request from 127.0.0.1:53637: 200,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 410,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=200, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Processing request from 127.0.0.1:53638: offset=5, k=5
+Sent response to 127.0.0.1:53638: 30 bytes
+Processing request from 127.0.0.1:53636: offset=410, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Added request from 127.0.0.1:53637: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 10,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 415,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=205, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Processing request from 127.0.0.1:53638: offset=10, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53636: offset=415, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53637: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 15,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 420,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=210, k=5
+Sent response to 127.0.0.1:53637: 50 bytes
+Processing request from 127.0.0.1:53638: offset=15, k=5
+Sent response to 127.0.0.1:53638: 50 bytes
+Processing request from 127.0.0.1:53636: offset=420, k=5
+Sent response to 127.0.0.1:53636: 34 bytes
+Added request from 127.0.0.1:53637: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 20,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 425,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=215, k=5
+Sent response to 127.0.0.1:53637: 43 bytes
+Processing request from 127.0.0.1:53638: offset=20, k=5
+Sent response to 127.0.0.1:53638: 49 bytes
+Processing request from 127.0.0.1:53636: offset=425, k=5
+Sent response to 127.0.0.1:53636: 34 bytes
+Added request from 127.0.0.1:53637: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 25,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 430,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=220, k=5
+Sent response to 127.0.0.1:53637: 41 bytes
+Processing request from 127.0.0.1:53638: offset=25, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53636: offset=430, k=5
+Sent response to 127.0.0.1:53636: 34 bytes
+Added request from 127.0.0.1:53637: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 435,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 30,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=225, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Processing request from 127.0.0.1:53638: offset=30, k=5
+Sent response to 127.0.0.1:53638: 48 bytes
+Processing request from 127.0.0.1:53636: offset=435, k=5
+Sent response to 127.0.0.1:53636: 31 bytes
+Added request from 127.0.0.1:53637: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 35,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 440,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=230, k=5
+Sent response to 127.0.0.1:53637: 29 bytes
+Processing request from 127.0.0.1:53638: offset=35, k=5
+Sent response to 127.0.0.1:53638: 45 bytes
+Processing request from 127.0.0.1:53636: offset=440, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Added request from 127.0.0.1:53637: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 40,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 445,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=235, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Processing request from 127.0.0.1:53638: offset=40, k=5
+Sent response to 127.0.0.1:53638: 39 bytes
+Processing request from 127.0.0.1:53636: offset=445, k=5
+Sent response to 127.0.0.1:53636: 38 bytes
+Added request from 127.0.0.1:53637: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 45,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 450,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=240, k=5
+Sent response to 127.0.0.1:53637: 25 bytes
+Processing request from 127.0.0.1:53638: offset=45, k=5
+Sent response to 127.0.0.1:53638: 35 bytes
+Processing request from 127.0.0.1:53636: offset=450, k=5
+Sent response to 127.0.0.1:53636: 27 bytes
+Added request from 127.0.0.1:53637: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 455,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=245, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Processing request from 127.0.0.1:53638: offset=50, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53636: offset=455, k=5
+Sent response to 127.0.0.1:53636: 33 bytes
+Added request from 127.0.0.1:53637: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 55,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 460,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=250, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Processing request from 127.0.0.1:53638: offset=55, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53636: offset=460, k=5
+Sent response to 127.0.0.1:53636: 39 bytes
+Added request from 127.0.0.1:53637: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 465,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 60,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=255, k=5
+Sent response to 127.0.0.1:53637: 47 bytes
+Processing request from 127.0.0.1:53638: offset=60, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53636: offset=465, k=5
+Sent response to 127.0.0.1:53636: 43 bytes
+Added request from 127.0.0.1:53637: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 65,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 470,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=260, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Processing request from 127.0.0.1:53638: offset=65, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53636: offset=470, k=5
+Sent response to 127.0.0.1:53636: 40 bytes
+Added request from 127.0.0.1:53637: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 70,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 475,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=265, k=5
+Sent response to 127.0.0.1:53637: 34 bytes
+Processing request from 127.0.0.1:53638: offset=70, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53636: offset=475, k=5
+Sent response to 127.0.0.1:53636: 37 bytes
+Added request from 127.0.0.1:53637: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 75,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 480,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=270, k=5
+Sent response to 127.0.0.1:53637: 25 bytes
+Processing request from 127.0.0.1:53638: offset=75, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53636: offset=480, k=5
+Sent response to 127.0.0.1:53636: 27 bytes
+Added request from 127.0.0.1:53638: 80,5 (Queue size: 1)
+Added request from 127.0.0.1:53636: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 275,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=275, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Processing request from 127.0.0.1:53638: offset=80, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53636: offset=485, k=5
+Sent response to 127.0.0.1:53636: 30 bytes
+Added request from 127.0.0.1:53637: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 85,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53636 (Remaining clients: 2)
+Client 127.0.0.1:53636 disconnected
+Processing request from 127.0.0.1:53638: offset=85, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53637: offset=280, k=5
+Sent response to 127.0.0.1:53637: 26 bytes
+Added request from 127.0.0.1:53638: 90,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=90, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53637: offset=285, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Added request from 127.0.0.1:53638: 95,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 290,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=95, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53637: offset=290, k=5
+Sent response to 127.0.0.1:53637: 30 bytes
+Added request from 127.0.0.1:53638: 100,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 295,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=100, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53637: offset=295, k=5
+Sent response to 127.0.0.1:53637: 44 bytes
+Added request from 127.0.0.1:53638: 105,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 300,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=105, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53637: offset=300, k=5
+Sent response to 127.0.0.1:53637: 35 bytes
+Added request from 127.0.0.1:53638: 110,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 305,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=110, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53637: offset=305, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Added request from 127.0.0.1:53638: 115,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 310,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=115, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53637: offset=310, k=5
+Sent response to 127.0.0.1:53637: 29 bytes
+Added request from 127.0.0.1:53638: 120,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 315,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=120, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53637: offset=315, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Added request from 127.0.0.1:53638: 125,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 320,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=125, k=5
+Sent response to 127.0.0.1:53638: 34 bytes
+Processing request from 127.0.0.1:53637: offset=320, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Added request from 127.0.0.1:53638: 130,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 325,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=130, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53637: offset=325, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Added request from 127.0.0.1:53638: 135,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 330,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=135, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53637: offset=330, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Added request from 127.0.0.1:53638: 140,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 335,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=140, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53637: offset=335, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Added request from 127.0.0.1:53638: 145,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 340,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=145, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53637: offset=340, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Added request from 127.0.0.1:53638: 150,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 345,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=150, k=5
+Sent response to 127.0.0.1:53638: 26 bytes
+Processing request from 127.0.0.1:53637: offset=345, k=5
+Sent response to 127.0.0.1:53637: 41 bytes
+Added request from 127.0.0.1:53638: 155,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 350,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=155, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53637: offset=350, k=5
+Sent response to 127.0.0.1:53637: 30 bytes
+Added request from 127.0.0.1:53638: 160,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 355,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=160, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53637: offset=355, k=5
+Sent response to 127.0.0.1:53637: 32 bytes
+Added request from 127.0.0.1:53638: 165,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 360,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=165, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53637: offset=360, k=5
+Sent response to 127.0.0.1:53637: 24 bytes
+Added request from 127.0.0.1:53638: 170,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 365,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=170, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53637: offset=365, k=5
+Sent response to 127.0.0.1:53637: 25 bytes
+Added request from 127.0.0.1:53638: 175,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 370,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=175, k=5
+Sent response to 127.0.0.1:53638: 44 bytes
+Processing request from 127.0.0.1:53637: offset=370, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Added request from 127.0.0.1:53638: 180,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 375,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=180, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53637: offset=375, k=5
+Sent response to 127.0.0.1:53637: 43 bytes
+Added request from 127.0.0.1:53638: 185,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 380,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=185, k=5
+Sent response to 127.0.0.1:53638: 28 bytes
+Processing request from 127.0.0.1:53637: offset=380, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Added request from 127.0.0.1:53638: 190,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 385,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=190, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53637: offset=385, k=5
+Sent response to 127.0.0.1:53637: 39 bytes
+Added request from 127.0.0.1:53637: 390,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 195,5 (Queue size: 1)
+New client connected: 127.0.0.1:53639
+Registered client 127.0.0.1:53639 (Total clients: 3)
+Added request from 127.0.0.1:53639: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=195, k=5
+Sent response to 127.0.0.1:53638: 35 bytes
+Processing request from 127.0.0.1:53639: offset=0, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53637: offset=390, k=5
+Sent response to 127.0.0.1:53637: 36 bytes
+Added request from 127.0.0.1:53638: 200,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 395,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=200, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53639: offset=5, k=5
+Sent response to 127.0.0.1:53639: 30 bytes
+Processing request from 127.0.0.1:53637: offset=395, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Added request from 127.0.0.1:53638: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 10,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 400,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=205, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=10, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53637: offset=400, k=5
+Sent response to 127.0.0.1:53637: 24 bytes
+Added request from 127.0.0.1:53638: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 15,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 405,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=210, k=5
+Sent response to 127.0.0.1:53638: 50 bytes
+Processing request from 127.0.0.1:53639: offset=15, k=5
+Sent response to 127.0.0.1:53639: 50 bytes
+Processing request from 127.0.0.1:53637: offset=405, k=5
+Sent response to 127.0.0.1:53637: 27 bytes
+Added request from 127.0.0.1:53638: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 20,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 410,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=215, k=5
+Sent response to 127.0.0.1:53638: 43 bytes
+Processing request from 127.0.0.1:53639: offset=20, k=5
+Sent response to 127.0.0.1:53639: 49 bytes
+Processing request from 127.0.0.1:53637: offset=410, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Added request from 127.0.0.1:53638: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 25,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 415,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=220, k=5
+Sent response to 127.0.0.1:53638: 41 bytes
+Processing request from 127.0.0.1:53639: offset=25, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Processing request from 127.0.0.1:53637: offset=415, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Added request from 127.0.0.1:53638: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 30,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 420,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=225, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53639: offset=30, k=5
+Sent response to 127.0.0.1:53639: 48 bytes
+Processing request from 127.0.0.1:53637: offset=420, k=5
+Sent response to 127.0.0.1:53637: 34 bytes
+Added request from 127.0.0.1:53638: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 35,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 425,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=230, k=5
+Sent response to 127.0.0.1:53638: 29 bytes
+Processing request from 127.0.0.1:53639: offset=35, k=5
+Sent response to 127.0.0.1:53639: 45 bytes
+Processing request from 127.0.0.1:53637: offset=425, k=5
+Sent response to 127.0.0.1:53637: 34 bytes
+Added request from 127.0.0.1:53638: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 40,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 430,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=235, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53639: offset=40, k=5
+Sent response to 127.0.0.1:53639: 39 bytes
+Processing request from 127.0.0.1:53637: offset=430, k=5
+Sent response to 127.0.0.1:53637: 34 bytes
+Added request from 127.0.0.1:53638: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 45,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 435,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=240, k=5
+Sent response to 127.0.0.1:53638: 25 bytes
+Processing request from 127.0.0.1:53639: offset=45, k=5
+Sent response to 127.0.0.1:53639: 35 bytes
+Processing request from 127.0.0.1:53637: offset=435, k=5
+Sent response to 127.0.0.1:53637: 31 bytes
+Added request from 127.0.0.1:53638: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 440,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=245, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53639: offset=50, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Processing request from 127.0.0.1:53637: offset=440, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Added request from 127.0.0.1:53638: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 55,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 445,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=250, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53639: offset=55, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Processing request from 127.0.0.1:53637: offset=445, k=5
+Sent response to 127.0.0.1:53637: 38 bytes
+Added request from 127.0.0.1:53638: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 450,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=255, k=5
+Sent response to 127.0.0.1:53638: 47 bytes
+Processing request from 127.0.0.1:53639: offset=60, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53637: offset=450, k=5
+Sent response to 127.0.0.1:53637: 27 bytes
+Added request from 127.0.0.1:53638: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 65,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 455,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=260, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53639: offset=65, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Processing request from 127.0.0.1:53637: offset=455, k=5
+Sent response to 127.0.0.1:53637: 33 bytes
+Added request from 127.0.0.1:53638: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 70,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 460,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=265, k=5
+Sent response to 127.0.0.1:53638: 34 bytes
+Processing request from 127.0.0.1:53639: offset=70, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53637: offset=460, k=5
+Sent response to 127.0.0.1:53637: 39 bytes
+Added request from 127.0.0.1:53638: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 75,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 465,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=270, k=5
+Sent response to 127.0.0.1:53638: 25 bytes
+Processing request from 127.0.0.1:53639: offset=75, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53637: offset=465, k=5
+Sent response to 127.0.0.1:53637: 43 bytes
+Added request from 127.0.0.1:53638: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 470,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 80,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=275, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53639: offset=80, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Processing request from 127.0.0.1:53637: offset=470, k=5
+Sent response to 127.0.0.1:53637: 40 bytes
+Added request from 127.0.0.1:53638: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 475,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 85,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=280, k=5
+Sent response to 127.0.0.1:53638: 26 bytes
+Processing request from 127.0.0.1:53639: offset=85, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Processing request from 127.0.0.1:53637: offset=475, k=5
+Sent response to 127.0.0.1:53637: 37 bytes
+Added request from 127.0.0.1:53639: 90,5 (Queue size: 1)
+Added request from 127.0.0.1:53637: 480,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=285, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=90, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Processing request from 127.0.0.1:53637: offset=480, k=5Added request from 127.0.0.1:53638: 290,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 95,5 (Queue size: 1)
+
+Sent response to 127.0.0.1:53637: 27 bytes
+Processing request from 127.0.0.1:53638: offset=290, k=5
+Sent response to 127.0.0.1:53638: 30 bytes
+Processing request from 127.0.0.1:53639: offset=95, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Added request from 127.0.0.1:53637: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 100,5 (Queue size: 1)
+Added request from 127.0.0.1:53638: 295,5 (Queue size: 1)
+Processing request from 127.0.0.1:53637: offset=485, k=5
+Sent response to 127.0.0.1:53637: 30 bytes
+Processing request from 127.0.0.1:53638: offset=295, k=5
+Sent response to 127.0.0.1:53638: 44 bytes
+Processing request from 127.0.0.1:53639: offset=100, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Added request from 127.0.0.1:53638: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 105,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53637 (Remaining clients: 2)
+Client 127.0.0.1:53637 disconnected
+Processing request from 127.0.0.1:53638: offset=300, k=5
+Sent response to 127.0.0.1:53638: 35 bytes
+Processing request from 127.0.0.1:53639: offset=105, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Added request from 127.0.0.1:53638: 305,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=305, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53639: offset=110, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Added request from 127.0.0.1:53638: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=310, k=5
+Sent response to 127.0.0.1:53638: 29 bytes
+Processing request from 127.0.0.1:53639: offset=115, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Added request from 127.0.0.1:53638: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=315, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=120, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Added request from 127.0.0.1:53638: 320,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=320, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53639: offset=125, k=5
+Sent response to 127.0.0.1:53639: 34 bytes
+Added request from 127.0.0.1:53638: 325,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=325, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=130, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Added request from 127.0.0.1:53638: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=330, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53639: offset=135, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Added request from 127.0.0.1:53638: 335,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 140,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=335, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53639: offset=140, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Added request from 127.0.0.1:53638: 340,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=340, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53639: offset=145, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Added request from 127.0.0.1:53638: 345,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=345, k=5
+Sent response to 127.0.0.1:53638: 41 bytes
+Processing request from 127.0.0.1:53639: offset=150, k=5
+Sent response to 127.0.0.1:53639: 26 bytes
+Added request from 127.0.0.1:53638: 350,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=350, k=5
+Sent response to 127.0.0.1:53638: 30 bytes
+Processing request from 127.0.0.1:53639: offset=155, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Added request from 127.0.0.1:53638: 355,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=355, k=5
+Sent response to 127.0.0.1:53638: 32 bytes
+Processing request from 127.0.0.1:53639: offset=160, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Added request from 127.0.0.1:53638: 360,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=360, k=5
+Sent response to 127.0.0.1:53638: 24 bytes
+Processing request from 127.0.0.1:53639: offset=165, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Added request from 127.0.0.1:53638: 365,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=365, k=5
+Sent response to 127.0.0.1:53638: 25 bytes
+Processing request from 127.0.0.1:53639: offset=170, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Added request from 127.0.0.1:53638: 370,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 175,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=370, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53639: offset=175, k=5
+Sent response to 127.0.0.1:53639: 44 bytes
+Added request from 127.0.0.1:53638: 375,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 180,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=375, k=5
+Sent response to 127.0.0.1:53638: 43 bytes
+Processing request from 127.0.0.1:53639: offset=180, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Added request from 127.0.0.1:53638: 380,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 185,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=380, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53639: offset=185, k=5
+Sent response to 127.0.0.1:53639: 28 bytes
+Added request from 127.0.0.1:53638: 385,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 190,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=385, k=5
+Sent response to 127.0.0.1:53638: 39 bytes
+Processing request from 127.0.0.1:53639: offset=190, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Added request from 127.0.0.1:53638: 390,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 195,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=390, k=5
+Sent response to 127.0.0.1:53638: 36 bytes
+Processing request from 127.0.0.1:53639: offset=195, k=5
+Sent response to 127.0.0.1:53639: 35 bytes
+Added request from 127.0.0.1:53638: 395,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 200,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=395, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=200, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Added request from 127.0.0.1:53638: 400,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 205,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=400, k=5
+Sent response to 127.0.0.1:53638: 24 bytes
+Processing request from 127.0.0.1:53639: offset=205, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Added request from 127.0.0.1:53638: 405,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 210,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=405, k=5
+Sent response to 127.0.0.1:53638: 27 bytes
+Processing request from 127.0.0.1:53639: offset=210, k=5
+Sent response to 127.0.0.1:53639: 50 bytes
+Added request from 127.0.0.1:53638: 410,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 215,5 (Queue size: 1)
+New client connected: 127.0.0.1:53640
+Registered client 127.0.0.1:53640 (Total clients: 3)
+Added request from 127.0.0.1:53640: 0,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=410, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53639: offset=215, k=5
+Sent response to 127.0.0.1:53639: 43 bytes
+Processing request from 127.0.0.1:53640: offset=0, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Added request from 127.0.0.1:53638: 415,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 5,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=415, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53639: offset=220, k=5
+Sent response to 127.0.0.1:53639: 41 bytes
+Processing request from 127.0.0.1:53640: offset=5, k=5
+Sent response to 127.0.0.1:53640: 30 bytes
+Added request from 127.0.0.1:53638: 420,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 10,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=420, k=5
+Sent response to 127.0.0.1:53638: 34 bytes
+Processing request from 127.0.0.1:53639: offset=225, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Processing request from 127.0.0.1:53640: offset=10, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Added request from 127.0.0.1:53638: 425,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 15,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=425, k=5
+Sent response to 127.0.0.1:53638: 34 bytes
+Processing request from 127.0.0.1:53639: offset=230, k=5
+Sent response to 127.0.0.1:53639: 29 bytes
+Processing request from 127.0.0.1:53640: offset=15, k=5
+Sent response to 127.0.0.1:53640: 50 bytes
+Added request from 127.0.0.1:53638: 430,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 20,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=430, k=5
+Sent response to 127.0.0.1:53638: 34 bytes
+Processing request from 127.0.0.1:53639: offset=235, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Processing request from 127.0.0.1:53640: offset=20, k=5
+Sent response to 127.0.0.1:53640: 49 bytes
+Added request from 127.0.0.1:53638: 435,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 25,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=435, k=5
+Sent response to 127.0.0.1:53638: 31 bytes
+Processing request from 127.0.0.1:53639: offset=240, k=5
+Sent response to 127.0.0.1:53639: 25 bytes
+Processing request from 127.0.0.1:53640: offset=25, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53638: 440,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 30,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=440, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53639: offset=245, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53640: offset=30, k=5
+Sent response to 127.0.0.1:53640: 48 bytes
+Added request from 127.0.0.1:53638: 445,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 35,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=445, k=5
+Sent response to 127.0.0.1:53638: 38 bytes
+Processing request from 127.0.0.1:53639: offset=250, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53640: offset=35, k=5
+Sent response to 127.0.0.1:53640: 45 bytes
+Added request from 127.0.0.1:53638: 450,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 40,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=450, k=5
+Sent response to 127.0.0.1:53638: 27 bytes
+Processing request from 127.0.0.1:53639: offset=255, k=5
+Sent response to 127.0.0.1:53639: 47 bytes
+Processing request from 127.0.0.1:53640: offset=40, k=5
+Sent response to 127.0.0.1:53640: 39 bytes
+Added request from 127.0.0.1:53638: 455,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 45,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=455, k=5
+Sent response to 127.0.0.1:53638: 33 bytes
+Processing request from 127.0.0.1:53639: offset=260, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53640: offset=45, k=5
+Sent response to 127.0.0.1:53640: 35 bytes
+Added request from 127.0.0.1:53638: 460,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 50,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=460, k=5
+Sent response to 127.0.0.1:53638: 39 bytes
+Processing request from 127.0.0.1:53639: offset=265, k=5
+Sent response to 127.0.0.1:53639: 34 bytes
+Processing request from 127.0.0.1:53640: offset=50, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53638: 465,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 55,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=465, k=5
+Sent response to 127.0.0.1:53638: 43 bytes
+Processing request from 127.0.0.1:53639: offset=270, k=5
+Sent response to 127.0.0.1:53639: 25 bytes
+Processing request from 127.0.0.1:53640: offset=55, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53638: 470,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 275,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=470, k=5
+Sent response to 127.0.0.1:53638: 40 bytes
+Processing request from 127.0.0.1:53639: offset=275, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53640: offset=60, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Added request from 127.0.0.1:53638: 475,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 280,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 65,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=475, k=5
+Sent response to 127.0.0.1:53638: 37 bytes
+Processing request from 127.0.0.1:53639: offset=280, k=5
+Sent response to 127.0.0.1:53639: 26 bytes
+Processing request from 127.0.0.1:53640: offset=65, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53638: 480,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 70,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=480, k=5
+Sent response to 127.0.0.1:53638: 27 bytes
+Processing request from 127.0.0.1:53639: offset=285, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Processing request from 127.0.0.1:53640: offset=70, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Added request from 127.0.0.1:53638: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 290,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 75,5 (Queue size: 1)
+Processing request from 127.0.0.1:53638: offset=485, k=5
+Sent response to 127.0.0.1:53638: 30 bytes
+Processing request from 127.0.0.1:53639: offset=290, k=5
+Sent response to 127.0.0.1:53639: 30 bytes
+Processing request from 127.0.0.1:53640: offset=75, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Added request from 127.0.0.1:53639: 295,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 80,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53638 (Remaining clients: 2)
+Client 127.0.0.1:53638 disconnected
+Processing request from 127.0.0.1:53639: offset=295, k=5
+Sent response to 127.0.0.1:53639: 44 bytes
+Processing request from 127.0.0.1:53640: offset=80, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 85,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=300, k=5
+Sent response to 127.0.0.1:53639: 35 bytes
+Processing request from 127.0.0.1:53640: offset=85, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53639: 305,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 90,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=305, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53640: offset=90, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53639: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 95,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=310, k=5
+Sent response to 127.0.0.1:53639: 29 bytes
+Processing request from 127.0.0.1:53640: offset=95, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53639: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 100,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=315, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Processing request from 127.0.0.1:53640: offset=100, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 320,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 105,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=320, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Processing request from 127.0.0.1:53640: offset=105, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 325,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 110,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=325, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Processing request from 127.0.0.1:53640: offset=110, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53639: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 115,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=330, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Processing request from 127.0.0.1:53640: offset=115, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Added request from 127.0.0.1:53639: 335,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 120,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=335, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Processing request from 127.0.0.1:53640: offset=120, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53639: 340,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 125,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=340, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Processing request from 127.0.0.1:53640: offset=125, k=5
+Sent response to 127.0.0.1:53640: 34 bytes
+Added request from 127.0.0.1:53639: 345,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 130,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=345, k=5
+Sent response to 127.0.0.1:53639: 41 bytes
+Processing request from 127.0.0.1:53640: offset=130, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 350,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 135,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=350, k=5
+Sent response to 127.0.0.1:53639: 30 bytes
+Processing request from 127.0.0.1:53640: offset=135, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53639: 355,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 140,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=355, k=5
+Sent response to 127.0.0.1:53639: 32 bytes
+Processing request from 127.0.0.1:53640: offset=140, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 360,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 145,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=360, k=5
+Sent response to 127.0.0.1:53639: 24 bytes
+Processing request from 127.0.0.1:53640: offset=145, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53639: 365,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 150,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=365, k=5
+Sent response to 127.0.0.1:53639: 25 bytes
+Processing request from 127.0.0.1:53640: offset=150, k=5
+Sent response to 127.0.0.1:53640: 26 bytes
+Added request from 127.0.0.1:53639: 370,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 155,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=370, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Processing request from 127.0.0.1:53640: offset=155, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53639: 375,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 160,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=375, k=5
+Sent response to 127.0.0.1:53639: 43 bytes
+Processing request from 127.0.0.1:53640: offset=160, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Added request from 127.0.0.1:53639: 380,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 165,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=380, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Processing request from 127.0.0.1:53640: offset=165, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53639: 385,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 170,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=385, k=5
+Sent response to 127.0.0.1:53639: 39 bytes
+Processing request from 127.0.0.1:53640: offset=170, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Added request from 127.0.0.1:53639: 390,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 175,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=390, k=5
+Sent response to 127.0.0.1:53639: 36 bytes
+Processing request from 127.0.0.1:53640: offset=175, k=5
+Sent response to 127.0.0.1:53640: 44 bytes
+Added request from 127.0.0.1:53639: 395,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 180,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=395, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Processing request from 127.0.0.1:53640: offset=180, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Added request from 127.0.0.1:53639: 400,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 185,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=400, k=5
+Sent response to 127.0.0.1:53639: 24 bytes
+Processing request from 127.0.0.1:53640: offset=185, k=5
+Sent response to 127.0.0.1:53640: 28 bytes
+Added request from 127.0.0.1:53639: 405,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 190,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=405, k=5
+Sent response to 127.0.0.1:53639: 27 bytes
+Processing request from 127.0.0.1:53640: offset=190, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53639: 410,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 195,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=410, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Processing request from 127.0.0.1:53640: offset=195, k=5
+Sent response to 127.0.0.1:53640: 35 bytes
+Added request from 127.0.0.1:53639: 415,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 200,5 (Queue size: 1)
+Processing request from 127.0.0.1:53639: offset=415, k=5
+New client connected: 127.0.0.1:53641
+Registered client 127.0.0.1:53641 (Total clients: 3)
+Added request from 127.0.0.1:53641: 0,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 420,5 (Queue size: 1)
+Sent response to 127.0.0.1:53639: 37 bytes
+Processing request from 127.0.0.1:53640: offset=200, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Processing request from 127.0.0.1:53641: offset=0, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Processing request from 127.0.0.1:53639: offset=420, k=5
+Sent response to 127.0.0.1:53639: 34 bytes
+Added request from 127.0.0.1:53640: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 5,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 425,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=205, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Processing request from 127.0.0.1:53641: offset=5, k=5
+Sent response to 127.0.0.1:53641: 30 bytes
+Processing request from 127.0.0.1:53639: offset=425, k=5
+Sent response to 127.0.0.1:53639: 34 bytes
+Added request from 127.0.0.1:53640: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 430,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 10,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=210, k=5
+Sent response to 127.0.0.1:53640: 50 bytes
+Processing request from 127.0.0.1:53641: offset=10, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Processing request from 127.0.0.1:53639: offset=430, k=5
+Sent response to 127.0.0.1:53639: 34 bytes
+Added request from 127.0.0.1:53640: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 15,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 435,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=215, k=5
+Sent response to 127.0.0.1:53640: 43 bytes
+Processing request from 127.0.0.1:53641: offset=15, k=5
+Sent response to 127.0.0.1:53641: 50 bytes
+Processing request from 127.0.0.1:53639: offset=435, k=5
+Sent response to 127.0.0.1:53639: 31 bytes
+Added request from 127.0.0.1:53640: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 20,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 440,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=220, k=5
+Sent response to 127.0.0.1:53640: 41 bytes
+Processing request from 127.0.0.1:53641: offset=20, k=5
+Sent response to 127.0.0.1:53641: 49 bytes
+Processing request from 127.0.0.1:53639: offset=440, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Added request from 127.0.0.1:53640: 225,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 25,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 445,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=225, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Processing request from 127.0.0.1:53641: offset=25, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Processing request from 127.0.0.1:53639: offset=445, k=5
+Sent response to 127.0.0.1:53639: 38 bytes
+Added request from 127.0.0.1:53640: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 30,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 450,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=230, k=5
+Sent response to 127.0.0.1:53640: 29 bytes
+Processing request from 127.0.0.1:53641: offset=30, k=5
+Sent response to 127.0.0.1:53641: 48 bytes
+Processing request from 127.0.0.1:53639: offset=450, k=5
+Sent response to 127.0.0.1:53639: 27 bytes
+Added request from 127.0.0.1:53640: 235,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 35,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 455,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=235, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Processing request from 127.0.0.1:53641: offset=35, k=5
+Sent response to 127.0.0.1:53641: 45 bytes
+Processing request from 127.0.0.1:53639: offset=455, k=5
+Sent response to 127.0.0.1:53639: 33 bytes
+Added request from 127.0.0.1:53640: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 40,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 460,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=240, k=5
+Sent response to 127.0.0.1:53640: 25 bytes
+Processing request from 127.0.0.1:53641: offset=40, k=5
+Sent response to 127.0.0.1:53641: 39 bytes
+Processing request from 127.0.0.1:53639: offset=460, k=5
+Sent response to 127.0.0.1:53639: 39 bytes
+Added request from 127.0.0.1:53640: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 45,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 465,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=245, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Processing request from 127.0.0.1:53641: offset=45, k=5
+Sent response to 127.0.0.1:53641: 35 bytes
+Processing request from 127.0.0.1:53639: offset=465, k=5
+Sent response to 127.0.0.1:53639: 43 bytes
+Added request from 127.0.0.1:53640: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 50,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 470,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=250, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Processing request from 127.0.0.1:53641: offset=50, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53639: offset=470, k=5
+Sent response to 127.0.0.1:53639: 40 bytes
+Added request from 127.0.0.1:53640: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 55,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 475,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=255, k=5
+Sent response to 127.0.0.1:53640: 47 bytes
+Processing request from 127.0.0.1:53641: offset=55, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53639: offset=475, k=5
+Sent response to 127.0.0.1:53639: 37 bytes
+Added request from 127.0.0.1:53640: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 480,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=260, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Processing request from 127.0.0.1:53641: offset=60, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Processing request from 127.0.0.1:53639: offset=480, k=5
+Sent response to 127.0.0.1:53639: 27 bytes
+Added request from 127.0.0.1:53640: 265,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 65,5 (Queue size: 1)
+Added request from 127.0.0.1:53639: 485,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=265, k=5
+Sent response to 127.0.0.1:53640: 34 bytes
+Processing request from 127.0.0.1:53641: offset=65, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Processing request from 127.0.0.1:53639: offset=485, k=5
+Sent response to 127.0.0.1:53639: 30 bytes
+Added request from 127.0.0.1:53640: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 70,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53639 (Remaining clients: 2)
+Client 127.0.0.1:53639 disconnected
+Processing request from 127.0.0.1:53641: offset=70, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Processing request from 127.0.0.1:53640: offset=270, k=5
+Sent response to 127.0.0.1:53640: 25 bytes
+Added request from 127.0.0.1:53641: 75,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 275,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=75, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Processing request from 127.0.0.1:53640: offset=275, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Added request from 127.0.0.1:53641: 80,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 280,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=80, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=280, k=5
+Sent response to 127.0.0.1:53640: 26 bytes
+Added request from 127.0.0.1:53641: 85,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 285,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=85, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53640: offset=285, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53641: 90,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 290,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=90, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Processing request from 127.0.0.1:53640: offset=290, k=5
+Sent response to 127.0.0.1:53640: 30 bytes
+Added request from 127.0.0.1:53641: 95,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 295,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=95, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Processing request from 127.0.0.1:53640: offset=295, k=5
+Sent response to 127.0.0.1:53640: 44 bytes
+Added request from 127.0.0.1:53641: 100,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 300,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=100, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=300, k=5
+Sent response to 127.0.0.1:53640: 35 bytes
+Added request from 127.0.0.1:53641: 105,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 305,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=105, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=305, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Added request from 127.0.0.1:53641: 110,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 310,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=110, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53640: offset=310, k=5
+Sent response to 127.0.0.1:53640: 29 bytes
+Added request from 127.0.0.1:53641: 115,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 315,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=115, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Processing request from 127.0.0.1:53640: offset=315, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53641: 120,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 320,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=120, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Processing request from 127.0.0.1:53640: offset=320, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53641: 125,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 325,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=125, k=5
+Sent response to 127.0.0.1:53641: 34 bytes
+Processing request from 127.0.0.1:53640: offset=325, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53641: 130,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 330,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=130, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=330, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53641: 135,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 335,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=135, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Processing request from 127.0.0.1:53640: offset=335, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53641: 140,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 340,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=140, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=340, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53641: 145,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 345,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=145, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Processing request from 127.0.0.1:53640: offset=345, k=5
+Sent response to 127.0.0.1:53640: 41 bytes
+Added request from 127.0.0.1:53641: 150,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 350,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=150, k=5
+Sent response to 127.0.0.1:53641: 26 bytes
+Processing request from 127.0.0.1:53640: offset=350, k=5
+Sent response to 127.0.0.1:53640: 30 bytes
+Added request from 127.0.0.1:53641: 155,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 355,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=155, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53640: offset=355, k=5
+Sent response to 127.0.0.1:53640: 32 bytes
+Added request from 127.0.0.1:53641: 160,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 360,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=160, k=5
+Sent response to 127.0.0.1:53641: 40 bytes
+Processing request from 127.0.0.1:53640: offset=360, k=5
+Sent response to 127.0.0.1:53640: 24 bytes
+Added request from 127.0.0.1:53641: 165,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 365,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=165, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53640: offset=365, k=5
+Sent response to 127.0.0.1:53640: 25 bytes
+Added request from 127.0.0.1:53641: 170,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 370,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=170, k=5
+Sent response to 127.0.0.1:53641: 40 bytes
+Processing request from 127.0.0.1:53640: offset=370, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Added request from 127.0.0.1:53641: 175,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 375,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=175, k=5
+Sent response to 127.0.0.1:53641: 44 bytes
+Processing request from 127.0.0.1:53640: offset=375, k=5
+Sent response to 127.0.0.1:53640: 43 bytes
+Added request from 127.0.0.1:53641: 180,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 380,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=180, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Processing request from 127.0.0.1:53640: offset=380, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Added request from 127.0.0.1:53641: 185,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 385,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=185, k=5
+Sent response to 127.0.0.1:53641: 28 bytes
+Processing request from 127.0.0.1:53640: offset=385, k=5
+Sent response to 127.0.0.1:53640: 39 bytes
+Added request from 127.0.0.1:53641: 190,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 390,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=190, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Processing request from 127.0.0.1:53640: offset=390, k=5
+Sent response to 127.0.0.1:53640: 36 bytes
+Added request from 127.0.0.1:53641: 195,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 395,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=195, k=5
+Sent response to 127.0.0.1:53641: 35 bytes
+Processing request from 127.0.0.1:53640: offset=395, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Added request from 127.0.0.1:53640: 400,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 200,5 (Queue size: 1)
+New client connected: 127.0.0.1:53642
+Registered client 127.0.0.1:53642 (Total clients: 3)
+Added request from 127.0.0.1:53642: 0,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 5,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 10,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 15,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 20,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 25,5 (Queue size: 6)
+Processing request from 127.0.0.1:53641: offset=200, k=5
+Sent response to 127.0.0.1:53641: 40 bytes
+Processing request from 127.0.0.1:53642: offset=0, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53640: offset=400, k=5
+Sent response to 127.0.0.1:53640: 24 bytes
+Processing request from 127.0.0.1:53642: offset=5, k=5
+Sent response to 127.0.0.1:53642: 30 bytes
+Processing request from 127.0.0.1:53642: offset=10, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53642: offset=15, k=5
+Sent response to 127.0.0.1:53642: 50 bytes
+Processing request from 127.0.0.1:53642: offset=20, k=5
+Sent response to 127.0.0.1:53642: 49 bytes
+Processing request from 127.0.0.1:53642: offset=25, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Added request from 127.0.0.1:53641: 205,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 405,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 30,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 35,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 40,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 45,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 50,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 55,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=405, k=5
+Sent response to 127.0.0.1:53640: 27 bytes
+Processing request from 127.0.0.1:53641: offset=205, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Processing request from 127.0.0.1:53642: offset=30, k=5
+Sent response to 127.0.0.1:53642: 48 bytes
+Processing request from 127.0.0.1:53642: offset=35, k=5
+Sent response to 127.0.0.1:53642: 45 bytes
+Processing request from 127.0.0.1:53642: offset=40, k=5
+Sent response to 127.0.0.1:53642: 39 bytes
+Processing request from 127.0.0.1:53642: offset=45, k=5
+Sent response to 127.0.0.1:53642: 35 bytes
+Processing request from 127.0.0.1:53642: offset=50, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Processing request from 127.0.0.1:53642: offset=55, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Added request from 127.0.0.1:53640: 410,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 60,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 65,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 70,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 75,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 80,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 85,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=410, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Processing request from 127.0.0.1:53641: offset=210, k=5
+Sent response to 127.0.0.1:53641: 50 bytes
+Processing request from 127.0.0.1:53642: offset=60, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53642: offset=65, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53642: offset=70, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53642: offset=75, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53642: offset=80, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=85, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Added request from 127.0.0.1:53640: 415,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 215,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 90,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 95,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 100,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 105,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 110,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 115,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=415, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Processing request from 127.0.0.1:53641: offset=215, k=5
+Sent response to 127.0.0.1:53641: 43 bytes
+Processing request from 127.0.0.1:53642: offset=90, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=95, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=100, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=105, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=110, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Processing request from 127.0.0.1:53642: offset=115, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Added request from 127.0.0.1:53641: 220,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 120,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 420,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 125,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 130,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 135,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 140,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 145,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=420, k=5
+Sent response to 127.0.0.1:53640: 34 bytes
+Processing request from 127.0.0.1:53641: offset=220, k=5
+Sent response to 127.0.0.1:53641: 41 bytes
+Processing request from 127.0.0.1:53642: offset=120, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53642: offset=125, k=5
+Sent response to 127.0.0.1:53642: 34 bytes
+Processing request from 127.0.0.1:53642: offset=130, k=5
+Added request from 127.0.0.1:53640: 425,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53640: offset=425, k=5
+Added request from 127.0.0.1:53641: 225,5 (Queue size: 1)
+Sent response to 127.0.0.1:53640: 34 bytes
+Processing request from 127.0.0.1:53641: offset=225, k=5
+Sent response to 127.0.0.1:53641: 40 bytes
+Processing request from 127.0.0.1:53642: offset=135, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=140, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=145, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Added request from 127.0.0.1:53642: 150,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 155,5 (Queue size: 2)
+Added request from 127.0.0.1:53640: 430,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 160,5 (Queue size: 3)
+Added request from 127.0.0.1:53641: 230,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 165,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 170,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 175,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=430, k=5
+Sent response to 127.0.0.1:53640: 34 bytes
+Processing request from 127.0.0.1:53641: offset=230, k=5
+Sent response to 127.0.0.1:53641: 29 bytes
+Processing request from 127.0.0.1:53642: offset=150, k=5
+Sent response to 127.0.0.1:53642: 26 bytes
+Processing request from 127.0.0.1:53642: offset=155, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Processing request from 127.0.0.1:53642: offset=160, k=5
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53642: offset=165, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Processing request from 127.0.0.1:53642: offset=170, k=5
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53642: offset=175, k=5
+Sent response to 127.0.0.1:53642: 44 bytes
+Added request from 127.0.0.1:53640: 435,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 180,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 185,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 190,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 195,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 200,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 205,5 (Queue size: 6)
+Added request from 127.0.0.1:53641: 235,5 (Queue size: 1)
+Processing request from 127.0.0.1:53640: offset=435, k=5
+Sent response to 127.0.0.1:53640: 31 bytes
+Processing request from 127.0.0.1:53641: offset=235, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Processing request from 127.0.0.1:53642: offset=180, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Processing request from 127.0.0.1:53642: offset=185, k=5
+Sent response to 127.0.0.1:53642: 28 bytes
+Processing request from 127.0.0.1:53642: offset=190, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53642: offset=195, k=5
+Sent response to 127.0.0.1:53642: 35 bytes
+Processing request from 127.0.0.1:53642: offset=200, k=5
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53642: offset=205, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Added request from 127.0.0.1:53640: 440,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 210,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 215,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 220,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 225,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 230,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 235,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=440, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Processing request from 127.0.0.1:53641: offset=240, k=5
+Sent response to 127.0.0.1:53641: 25 bytes
+Processing request from 127.0.0.1:53642: offset=210, k=5
+Sent response to 127.0.0.1:53642: 50 bytes
+Processing request from 127.0.0.1:53642: offset=215, k=5
+Sent response to 127.0.0.1:53642: 43 bytes
+Processing request from 127.0.0.1:53642: offset=220, k=5
+Sent response to 127.0.0.1:53642: 41 bytes
+Processing request from 127.0.0.1:53642: offset=225, k=5
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53642: offset=230, k=5
+Sent response to 127.0.0.1:53642: 29 bytes
+Processing request from 127.0.0.1:53642: offset=235, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Added request from 127.0.0.1:53640: 445,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 240,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 245,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 245,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 250,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 255,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 260,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 265,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=445, k=5
+Sent response to 127.0.0.1:53640: 38 bytes
+Processing request from 127.0.0.1:53641: offset=245, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Processing request from 127.0.0.1:53642: offset=240, k=5
+Sent response to 127.0.0.1:53642: 25 bytes
+Processing request from 127.0.0.1:53642: offset=245, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53642: offset=250, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53642: offset=255, k=5
+Sent response to 127.0.0.1:53642: 47 bytes
+Processing request from 127.0.0.1:53642: offset=260, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53642: offset=265, k=5
+Sent response to 127.0.0.1:53642: 34 bytes
+Added request from 127.0.0.1:53640: 450,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 250,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 270,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 275,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 280,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 285,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 290,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 295,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=450, k=5
+Sent response to 127.0.0.1:53640: 27 bytes
+Processing request from 127.0.0.1:53641: offset=250, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Processing request from 127.0.0.1:53642: offset=270, k=5
+Sent response to 127.0.0.1:53642: 25 bytes
+Processing request from 127.0.0.1:53642: offset=275, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53642: offset=280, k=5
+Sent response to 127.0.0.1:53642: 26 bytes
+Processing request from 127.0.0.1:53642: offset=285, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=290, k=5
+Sent response to 127.0.0.1:53642: 30 bytes
+Processing request from 127.0.0.1:53642: offset=295, k=5
+Sent response to 127.0.0.1:53642: 44 bytes
+Added request from 127.0.0.1:53640: 455,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 305,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 310,5 (Queue size: 3)
+Added request from 127.0.0.1:53641: 255,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 315,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 320,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 325,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=455, k=5
+Sent response to 127.0.0.1:53640: 33 bytes
+Processing request from 127.0.0.1:53641: offset=255, k=5
+Sent response to 127.0.0.1:53641: 47 bytes
+Processing request from 127.0.0.1:53642: offset=300, k=5
+Sent response to 127.0.0.1:53642: 35 bytes
+Processing request from 127.0.0.1:53642: offset=305, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53642: offset=310, k=5
+Sent response to 127.0.0.1:53642: 29 bytes
+Processing request from 127.0.0.1:53642: offset=315, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=320, k=5
+Added request from 127.0.0.1:53640: 460,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53640: offset=460, k=5
+Sent response to 127.0.0.1:53640: 39 bytes
+Processing request from 127.0.0.1:53642: offset=325, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Added request from 127.0.0.1:53641: 260,5 (Queue size: 1)
+Added request from 127.0.0.1:53640: 465,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 330,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 335,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 340,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 345,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 350,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 355,5 (Queue size: 6)
+Processing request from 127.0.0.1:53640: offset=465, k=5
+Sent response to 127.0.0.1:53640: 43 bytes
+Processing request from 127.0.0.1:53641: offset=260, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Processing request from 127.0.0.1:53642: offset=330, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=335, k=5
+Added request from 127.0.0.1:53640: 470,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53640: offset=470, k=5
+Sent response to 127.0.0.1:53640: 40 bytes
+Processing request from 127.0.0.1:53642: offset=340, k=5
+Added request from 127.0.0.1:53641: 265,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53641: offset=265, k=5
+Added request from 127.0.0.1:53642: 360,5 (Queue size: 4)
+Sent response to 127.0.0.1:53641: 34 bytes
+Processing request from 127.0.0.1:53642: offset=345, k=5
+Added request from 127.0.0.1:53642: 365,5 (Queue size: 4)
+Added request from 127.0.0.1:53640: 475,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 270,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 41 bytes
+Processing request from 127.0.0.1:53640: offset=475, k=5
+Sent response to 127.0.0.1:53640: 37 bytes
+Processing request from 127.0.0.1:53641: offset=270, k=5
+Added request from 127.0.0.1:53642: 370,5 (Queue size: 5)
+Sent response to 127.0.0.1:53641: 25 bytes
+Processing request from 127.0.0.1:53642: offset=350, k=5
+Sent response to 127.0.0.1:53642: 30 bytes
+Processing request from 127.0.0.1:53642: offset=355, k=5
+Sent response to 127.0.0.1:53642: 32 bytes
+Processing request from 127.0.0.1:53642: offset=360, k=5
+Added request from 127.0.0.1:53642: 375,5 (Queue size: 3)
+Added request from 127.0.0.1:53640: 480,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 24 bytes
+Processing request from 127.0.0.1:53640: offset=480, k=5
+Added request from 127.0.0.1:53641: 275,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 380,5 (Queue size: 4)
+Sent response to 127.0.0.1:53640: 27 bytes
+Processing request from 127.0.0.1:53641: offset=275, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Processing request from 127.0.0.1:53642: offset=365, k=5
+Added request from 127.0.0.1:53640: 485,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 385,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 390,5 (Queue size: 5)
+Added request from 127.0.0.1:53641: 280,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 25 bytes
+Processing request from 127.0.0.1:53640: offset=485, k=5
+Sent response to 127.0.0.1:53640: 30 bytes
+Processing request from 127.0.0.1:53641: offset=280, k=5
+Added request from 127.0.0.1:53642: 395,5 (Queue size: 6)
+Sent response to 127.0.0.1:53641: 26 bytes
+Processing request from 127.0.0.1:53642: offset=370, k=5
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53642: offset=375, k=5
+Sent response to 127.0.0.1:53642: 43 bytes
+Processing request from 127.0.0.1:53642: offset=380, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53642: offset=385, k=5
+Sent response to 127.0.0.1:53642: 39 bytes
+Processing request from 127.0.0.1:53642: offset=390, k=5
+Sent response to 127.0.0.1:53642: 36 bytes
+Processing request from 127.0.0.1:53642: offset=395, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Added request from 127.0.0.1:53641: 285,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 400,5 (Queue size: 1)
+Unregistered client 127.0.0.1:53640 (Remaining clients: 2)
+Added request from 127.0.0.1:53642: 405,5 (Queue size: 2)
+Client 127.0.0.1:53640 disconnected
+Added request from 127.0.0.1:53642: 410,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 415,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 420,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 425,5 (Queue size: 6)
+Processing request from 127.0.0.1:53641: offset=285, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Processing request from 127.0.0.1:53642: offset=400, k=5
+Sent response to 127.0.0.1:53642: 24 bytes
+Processing request from 127.0.0.1:53642: offset=405, k=5
+Sent response to 127.0.0.1:53642: 27 bytes
+Processing request from 127.0.0.1:53642: offset=410, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Processing request from 127.0.0.1:53642: offset=415, k=5Added request from 127.0.0.1:53641: 290,5 (Queue size: 1)
+
+Added request from 127.0.0.1:53642: 430,5 (Queue size: 3)
+Sent response to 127.0.0.1:53642: 37 bytes
+Processing request from 127.0.0.1:53641: offset=290, k=5
+Sent response to 127.0.0.1:53641: 30 bytes
+Processing request from 127.0.0.1:53642: offset=420, k=5
+Added request from 127.0.0.1:53642: 435,5 (Queue size: 3)
+Sent response to 127.0.0.1:53642: 34 bytes
+Processing request from 127.0.0.1:53642: offset=425, k=5
+Added request from 127.0.0.1:53642: 440,5 (Queue size: 3)
+Added request from 127.0.0.1:53641: 295,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 34 bytes
+Processing request from 127.0.0.1:53641: offset=295, k=5
+Added request from 127.0.0.1:53642: 445,5 (Queue size: 4)
+Sent response to 127.0.0.1:53641: 44 bytes
+Processing request from 127.0.0.1:53642: offset=430, k=5
+Sent response to 127.0.0.1:53642: 34 bytes
+Processing request from 127.0.0.1:53642: offset=435, k=5
+Sent response to 127.0.0.1:53642: 31 bytes
+Processing request from 127.0.0.1:53642: offset=440, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Processing request from 127.0.0.1:53642: offset=445, k=5
+Sent response to 127.0.0.1:53642: 38 bytes
+Added request from 127.0.0.1:53642: 450,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 300,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 455,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 460,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 465,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 470,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 475,5 (Queue size: 6)
+Processing request from 127.0.0.1:53641: offset=300, k=5
+Sent response to 127.0.0.1:53641: 35 bytes
+Processing request from 127.0.0.1:53642: offset=450, k=5
+Sent response to 127.0.0.1:53642: 27 bytes
+Processing request from 127.0.0.1:53642: offset=455, k=5
+Sent response to 127.0.0.1:53642: 33 bytes
+Processing request from 127.0.0.1:53642: offset=460, k=5
+Sent response to 127.0.0.1:53642: 39 bytes
+Processing request from 127.0.0.1:53642: offset=465, k=5
+Sent response to 127.0.0.1:53642: 43 bytes
+Processing request from 127.0.0.1:53642: offset=470, k=5
+Added request from 127.0.0.1:53641: 305,5 (Queue size: 1)
+Sent response to 127.0.0.1:53642: 40 bytes
+Processing request from 127.0.0.1:53641: offset=305, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Processing request from 127.0.0.1:53642: offset=475, k=5
+Sent response to 127.0.0.1:53642: 37 bytes
+Added request from 127.0.0.1:53642: 480,5 (Queue size: 1)
+Added request from 127.0.0.1:53641: 310,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 485,5 (Queue size: 2)
+Added request from 127.0.0.1:53642: 490,5 (Queue size: 3)
+Added request from 127.0.0.1:53642: 495,5 (Queue size: 4)
+Added request from 127.0.0.1:53642: 500,5 (Queue size: 5)
+Added request from 127.0.0.1:53642: 505,5 (Queue size: 6)
+Processing request from 127.0.0.1:53641: offset=310, k=5
+Sent response to 127.0.0.1:53641: 29 bytes
+Processing request from 127.0.0.1:53642: offset=480, k=5
+Sent response to 127.0.0.1:53642: 27 bytes
+Processing request from 127.0.0.1:53642: offset=485, k=5
+Sent response to 127.0.0.1:53642: 30 bytes
+Processing request from 127.0.0.1:53642: offset=490, k=5
+Sent response to 127.0.0.1:53642: 4 bytes
+Processing request from 127.0.0.1:53642: offset=495, k=5
+Sent response to 127.0.0.1:53642: 4 bytes
+Processing request from 127.0.0.1:53642: offset=500, k=5
+Sent response to 127.0.0.1:53642: 4 bytes
+Processing request from 127.0.0.1:53642: offset=505, k=5
+Sent response to 127.0.0.1:53642: 4 bytes
+Added request from 127.0.0.1:53641: 315,5 (Queue size: 1)
+Added request from 127.0.0.1:53642: 510,5 (Queue size: 1)
+Client 127.0.0.1:53642 disconnected unexpectedly
+Unregistered client 127.0.0.1:53642 (Remaining clients: 1)
+Client 127.0.0.1:53642 disconnected
+Processing request from 127.0.0.1:53641: offset=315, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Added request from 127.0.0.1:53641: 320,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=320, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Added request from 127.0.0.1:53641: 325,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=325, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Added request from 127.0.0.1:53641: 330,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=330, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Added request from 127.0.0.1:53641: 335,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=335, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Added request from 127.0.0.1:53641: 340,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=340, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Added request from 127.0.0.1:53641: 345,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=345, k=5
+Sent response to 127.0.0.1:53641: 41 bytes
+Added request from 127.0.0.1:53641: 350,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=350, k=5
+Sent response to 127.0.0.1:53641: 30 bytes
+Added request from 127.0.0.1:53641: 355,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=355, k=5
+Sent response to 127.0.0.1:53641: 32 bytes
+Added request from 127.0.0.1:53641: 360,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=360, k=5
+Sent response to 127.0.0.1:53641: 24 bytes
+Added request from 127.0.0.1:53641: 365,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=365, k=5
+Sent response to 127.0.0.1:53641: 25 bytes
+Added request from 127.0.0.1:53641: 370,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=370, k=5
+Sent response to 127.0.0.1:53641: 40 bytes
+Added request from 127.0.0.1:53641: 375,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=375, k=5
+Sent response to 127.0.0.1:53641: 43 bytes
+Added request from 127.0.0.1:53641: 380,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=380, k=5
+Sent response to 127.0.0.1:53641: 33 bytes
+Added request from 127.0.0.1:53641: 385,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=385, k=5
+Sent response to 127.0.0.1:53641: 39 bytes
+Added request from 127.0.0.1:53641: 390,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=390, k=5
+Sent response to 127.0.0.1:53641: 36 bytes
+Added request from 127.0.0.1:53641: 395,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=395, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Added request from 127.0.0.1:53641: 400,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=400, k=5
+Sent response to 127.0.0.1:53641: 24 bytes
+Added request from 127.0.0.1:53641: 405,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=405, k=5
+Sent response to 127.0.0.1:53641: 27 bytes
+Added request from 127.0.0.1:53641: 410,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=410, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Added request from 127.0.0.1:53641: 415,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=415, k=5
+Sent response to 127.0.0.1:53641: 37 bytes
+Added request from 127.0.0.1:53641: 420,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=420, k=5
+Sent response to 127.0.0.1:53641: 34 bytes
+Added request from 127.0.0.1:53641: 425,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=425, k=5
+Sent response to 127.0.0.1:53641: 34 bytes
+Added request from 127.0.0.1:53641: 430,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=430, k=5
+Sent response to 127.0.0.1:53641: 34 bytes
+Added request from 127.0.0.1:53641: 435,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=435, k=5
+Sent response to 127.0.0.1:53641: 31 bytes
+Added request from 127.0.0.1:53641: 440,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=440, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Added request from 127.0.0.1:53641: 445,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=445, k=5
+Sent response to 127.0.0.1:53641: 38 bytes
+Added request from 127.0.0.1:53641: 450,5 (Queue size: 1)
+Processing request from 127.0.0.1:53641: offset=450, k=5
+Sent response to 127.0.0.1:53641: 27 bytes
+Added request from 127.0.0.1:53641: 455,5 (Queue size: 1)
